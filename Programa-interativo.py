@@ -1,7 +1,7 @@
-#Imprima no terminal uma mensagem de boas vidas.
+#Imprima no terminal uma mensagem de boas vindas.
 print("Bem vinda Natalina!")
 
-#Escreva uma mensagem para pedir o mone do usuário e guarde em uma variável chamada "nome"
+#Escreva uma mensagem para pedir o nome do usuário e guarde em uma variável chamada "nome"
 nome = input("Qual o seu nome?: ")
 #Escreva uma mensagem para pedir o sobrenome do usuário e guarde em uma variável chamada "sobrenome" 
 sobrenome = input("digite o seu sobrenome: ")
